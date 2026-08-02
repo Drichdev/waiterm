@@ -6,3 +6,6 @@ models/
 *.log
 .env
 .pytest_cache/
+
+# OS
+.DS_Store

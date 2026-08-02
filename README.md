@@ -1,8 +1,11 @@
 # waiterm
 
 Terminal augmenté par LLM local : un vrai shell PTY (bash/zsh/pwsh),
-plus une fonctionnalité de recherche/génération basée sur un petit LLM tournant
-**entièrement en local**.
+plus une fonctionnalité de recherche/génération basée sur de petit LLM.
+
+### Preview
+
+![Project Preview](assets/demo.png)
 
 ## Architecture
 
