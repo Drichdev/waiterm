@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>waiterm</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="model-selector" id="model-selector">
+      <button id="model-selector-btn" class="model-selector-btn" type="button">
+        <span id="model-selector-label">Modèle</span>
+        <span class="chevron">▾</span>
+      </button>
+      <div id="model-dropdown" class="model-dropdown hidden"></div>
+    </div>
+  </div>
+
+  <div id="chat" class="chat">
+  </div>
+
+  <form id="input-form" class="input-bar">
+    <div class="input-box">
+      <span class="prompt-glyph">&gt;</span>
+      <input
+        id="input"
+        type="text"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder=""
+        disabled
+      />
+    </div>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
