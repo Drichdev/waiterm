@@ -75,11 +75,7 @@ python -m waiterm.app
 ### Mode application desktop (fenêtre native, interface bulles de chat)
 
 `waiterm-desktop` ouvre une vraie fenêtre native (via `pywebview`) chargeant
-une petite interface HTML/CSS/JS locale (`src/waiterm/webui/`) : messages de
-l'utilisateur en bulle à droite (`border-radius: 50px`), réponses du LLM et
-sorties de commandes à gauche sans bulle. Aucun serveur HTTP externe requis,
-`pywebview` charge directement le fichier `index.html`.
-
+une petite interface HTML/CSS/JS locale (`src/waiterm/webui/`).
 ```bash
 waiterm-desktop
 # ou directement :
@@ -153,3 +149,4 @@ src/waiterm/
 - Support Ollama comme second `LLMProvider` (utile si l'utilisateur a déjà
   Ollama installé, évite de dupliquer le stockage des modèles).
 - Historique persistant des questions/réponses (SQLite) pour ré-affiner le rerank.
+
