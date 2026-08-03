@@ -54,7 +54,7 @@ curl -fsSL https://raw.githubusercontent.com/Drichdev/waiterm/main/install.sh | 
 ## Installation manuelle (dev)
 
 ```bash
-python3 -m venv venv
+python3.12 -m venv venv
 source venv/bin/activate
 pip install -e .   # ou: pip install -e . --upgrade si tu avais déjà un venv avec d'anciennes versions
 cp .env.example .env   # ajuster si besoin
@@ -79,6 +79,7 @@ python -m waiterm.app
 
 `waiterm-desktop` ouvre une vraie fenêtre native (via `pywebview`) chargeant
 une petite interface HTML/CSS/JS locale (`src/waiterm/webui/`).
+
 ```bash
 waiterm-desktop
 # ou directement :
