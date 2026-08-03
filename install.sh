@@ -1,14 +1,8 @@
 #!/usr/bin/env bash
-#
-# Installation de waiterm en une commande :
-#
-#   curl -fsSL https://raw.githubusercontent.com/<TON_USER>/<TON_REPO>/main/install.sh | bash
-#
-# ⚠️  Remplace REPO_URL ci-dessous par l'URL de ton dépôt avant publication.
-#
+
 set -euo pipefail
 
-REPO_URL="https://github.com/<TON_USER>/<TON_REPO>.git"
+REPO_URL="https://github.com/Drichdev/waiterm.git"
 INSTALL_DIR="${WAITERM_INSTALL_DIR:-$HOME/.waiterm}"
 
 log()  { printf "\033[1;36m==>\033[0m %s\n" "$1"; }
@@ -65,7 +59,7 @@ chmod +x "$WRAPPER_TUI"
 
 log "Installation terminée."
 echo ""
-echo "  Application desktop (bulles de chat) : waiterm-desktop"
+echo "  Application desktop : waiterm-desktop"
 echo "  Terminal classique (TUI)             : waiterm"
 echo ""
 
